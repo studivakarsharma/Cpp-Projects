@@ -1,0 +1,8 @@
+# Default target (runs if you just type mingw32-make)
+all:
+	@echo Type "mingw32-make <filename>" to compile a specific file.
+	@echo Example: if you have test.cpp, type: mingw32-make test
+
+# This magic rule lets you compile ANY single C++ file automatically
+%: %.cpp
+	g++ $< -o $*.exe
