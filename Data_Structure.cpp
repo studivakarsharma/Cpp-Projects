@@ -49,7 +49,7 @@ int main(){
     cout<<endl;
 
 
-    stack<int>S{};      // follow LIFO where the last element is the fit=rst element
+    stack<int>S{};      // follow LIFO where the last element is the first element
 
     S.push(1);          // top,pop,size,empty.swap,emplace 
     S.push(2);
@@ -74,7 +74,7 @@ int main(){
          cout<<endl;
 
 map<string,int>m;         //   it is a collection of sorted pairs based on unique keys(first element) order
-m["Hello"]=1;
+m["Hello"]=1; 1q    
 m["BY"]=2;
 m["Good night"]=3;
 

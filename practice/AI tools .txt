@@ -1,0 +1,62 @@
+  
+
+
+Tool 1.
+
+NotebookLM
+
+Summaries any PDF , scan doc,book,articles, Genersate ppt
+
+2.  Wisper Flow ai
+
+voice to text ai
+https://wisprflow.ai/
+
+3. Stich by google
+user-interface 
+make Application or website or redesign
+https://stitch.withgoogle.com/
+
+4. AI studio
+
+use uI and generate code
+
+write code for app or things
+
+https://aistudio.google.com/
+
+5. Gemini
+
+generate image
+https://gemini.google.com/
+
+6. claude
+
+for tech background
+like creating app
+
+https://claude.ai
+
+7. Julius
+Data Analysis
+https://julius.ai/
+
+8. ATS Detector
+
+https://chatgpt.com/g/g-67b866a648a88191b29e8274026994fd-be10x-ats-resume-generator
+
+it can also work as a Interviewer
+
+9. comet by perplexity
+
+https://www.perplexity.ai/comet
+
+for finding jobs
+
+10. n9n
+ personal assistant (agentic ai)
+
+
+if we don't upload anything previously on cluade and ask claude to access data from pc that is not uploaded on it can it access from other device
+
+https://n8n.io/
