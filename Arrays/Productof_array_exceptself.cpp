@@ -53,3 +53,20 @@ vector<int> Two_Pointer(vector<int> arr){
     }
     return res;
 }
+
+
+// class Solution {
+// public:
+//     vector<int> productExceptSelf(vector<int>& nums) {
+//         int mult=1;
+//         vector<int>ans(nums.size(),1);
+//         for(int i=0;i<nums.size();i++){
+//             mult*=nums[i];
+//         }
+//         for(int i=0;i<nums.size();i++){
+//             if(nums[i]==0){nums=mult;continue;}
+//             nums[i]=mult/nums[i];
+//         }
+//         return nums;
+//     }
+// };
