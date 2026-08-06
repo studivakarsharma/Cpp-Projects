@@ -4,6 +4,7 @@ using namespace std;
 
 vector<int> Brute(vector<int>);
 vector<int> Two_Pointer(vector<int>);
+vector<int> Optimal(vector<int>);
 int main(){
     vector<int> arr{1,2,3,4};
 
@@ -54,6 +55,19 @@ vector<int> Two_Pointer(vector<int> arr){
     return res;
 }
 
+vector<int>Optimal(vector<int>vec){
+    int n=vec.size();
+    vector<int>Prefix(n,1);
+    for(int i=1;i<n;i++){
+        Prefix[i]=Prefix[i-1]*vec[i-1];
+    }
+    int Suffix=1;
+    for(int i=n-1;i>=0;i--){
+        Prefix[i]*=Suffix;
+        Suffix*=vec[i];
+    }
+    return Prefix;
+}
 
 // class Solution {
 // public:
